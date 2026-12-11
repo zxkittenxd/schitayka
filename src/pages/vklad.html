@@ -1,0 +1,82 @@
+<nav class="crumbs"><a href="index.html">Считайка</a> → Вклад</nav>
+<section class="hero">
+<span class="badge">● С капитализацией и пополнениями</span>
+<h1>Калькулятор вклада (депозита)</h1>
+<p class="lead">Сколько принесёт вклад к концу срока: с ежемесячной капитализацией процентов, регулярными пополнениями и — если нужно — с удержанием подоходного налога с процентов.</p>
+<p class="updated">Расчёт в BYN или валюте · пересборка {{BUILD_DATE}}</p>
+</section>
+
+<div class="calc">
+<div class="card">
+<div class="field"><label for="vk-sum">Начальная сумма, Br</label><input type="number" id="vk-sum" value="5000" min="0" step="any" inputmode="decimal"></div>
+<div class="field"><label for="vk-rate">Ставка, % годовых</label><input type="number" id="vk-rate" value="12" min="0" max="100" step="0.1" inputmode="decimal"><div class="hint">Ставки по безотзывным вкладам в BYN у банков РБ обычно заметно выше, чем по валютным.</div></div>
+<div class="field"><label for="vk-term">Срок, месяцев</label><input type="number" id="vk-term" value="12" min="1" max="600" step="1" inputmode="numeric"></div>
+<div class="field"><label for="vk-add">Пополнение каждый месяц, Br</label><input type="number" id="vk-add" value="0" min="0" step="any" inputmode="decimal"></div>
+<div class="check"><input type="checkbox" id="vk-cap" checked><label for="vk-cap">Ежемесячная капитализация (проценты остаются на вкладе и сами начинают приносить доход)</label></div>
+<div class="check"><input type="checkbox" id="vk-tax"><label for="vk-tax">Удержать подоходный налог 13% с процентов</label></div>
+<div class="note">Налог зависит от срока размещения: проценты по вкладам в BYN <strong>менее чем на 1 год</strong> и в валюте <strong>менее чем на 2 года</strong> облагаются подоходным 13% — банк удерживает его сам. По более длинным вкладам налога нет. Каждое пополнение считается со своей даты — детали в <a href="https://www.nbrb.by/today/faq/incometax" rel="nofollow noopener" target="_blank">разъяснении НБРБ</a>.</div>
+</div>
+<div>
+<div class="result">
+<div class="lbl">Доход за срок (проценты после налога)</div>
+<div class="big" id="vk-income">—</div>
+</div>
+<div class="card" style="margin-top:14px">
+<div class="kv"><span>Внесено собственных денег</span><b id="vk-deposited">—</b></div>
+<div class="kv"><span>Проценты начисленные</span><b id="vk-gross">—</b></div>
+<div class="kv"><span>Налог 13% с процентов</span><b id="vk-taxsum">—</b></div>
+<div class="kv"><span><strong>Итог на счёте в конце срока</strong></span><b id="vk-total">—</b></div>
+<div class="kv"><span>Эффективная доходность за срок</span><b id="vk-eff">—</b></div>
+</div>
+</div>
+</div>
+
+<h2>Частые вопросы</h2>
+<details class="faq"><summary>Что даёт капитализация процентов?</summary><div class="faq-a"><p>Без капитализации проценты каждый месяц уходят на отдельный счёт и в работе не участвуют. С капитализацией они прибавляются к вкладу, и в следующем месяце процент начисляется уже на увеличенную сумму — сложный процент. Пример: 5 000 Br под 12% на 12 месяцев без капитализации дадут 600 Br дохода, с ежемесячной капитализацией — около 634 Br. Чем длиннее срок и выше ставка, тем сильнее эффект.</p></div></details>
+<details class="faq"><summary>Облагаются ли проценты по вкладам налогом в Беларуси?</summary><div class="faq-a"><p>По официальному разъяснению НБРБ подоходный налог 13% удерживается с процентов (по ставке выше ставки «до востребования») по вкладам <strong>в белорусских рублях сроком менее 1 года</strong> и <strong>в иностранной валюте сроком менее 2 лет</strong>. Срок считается от даты каждого взноса до даты снятия — поэтому пополнение длинного вклада незадолго до конца срока может облагаться налогом. По вкладам, размещённым на 1 год и дольше (BYN) или 2 года и дольше (валюта), налога нет. Источник: <a href="https://www.nbrb.by/today/faq/incometax" rel="nofollow noopener" target="_blank">FAQ Нацбанка</a>.</p></div></details>
+<details class="faq"><summary>Чем безотзывный вклад отличается от отзывного?</summary><div class="faq-a"><p>Безотзывный нельзя забрать до конца срока без согласия банка (ст. 186 Банковского кодекса) — за это банки дают более высокую ставку. Отзывный можно закрыть в любой момент, но ставка ниже. Подушку безопасности удобнее держать на отзывном, деньги «на цель под срок» — на безотзывном: длинные сроки (от 1 года в BYN) вдобавок означают проценты без подоходного налога.</p></div></details>
+<details class="faq"><summary>Насколько точен расчёт?</summary><div class="faq-a"><p>Калькулятор считает равные месяцы (ставка/12) — стандартная модель для сравнения предложений. Банки начисляют проценты по фактическим дням (365/366), могут капитализировать ежеквартально или платить проценты в конце срока, поэтому итог может отличаться на несколько рублей. Для валютных вкладов помните про курсовой риск: доход в валюте не гарантирует доход в рублях.</p></div></details>
+
+<div class="related">
+<a href="kredit.html">🏦 Кредитный калькулятор</a>
+<a href="kurs-valjut.html">💱 Курсы валют НБРБ</a>
+<a href="zarplata.html">💼 Зарплата «на руки»</a>
+<a href="posylka.html">📦 Пошлина на посылку</a>
+</div>
+
+<script>
+(function () {
+  function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  ready(function () {
+    var SC = window.SC;
+    var el = function (id) { return document.getElementById(id); };
+    function calc() {
+      var S = SC.parse(el('vk-sum').value);
+      var rate = SC.parse(el('vk-rate').value);
+      var n = Math.min(600, Math.max(1, Math.round(SC.parse(el('vk-term').value))));
+      var add = SC.parse(el('vk-add').value);
+      var cap = el('vk-cap').checked;
+      var taxed = el('vk-tax').checked;
+      var bal = S, accrued = 0, deposited = S;
+      var m = rate / 1200;
+      for (var k = 0; k < n; k++) {
+        var interest = bal * m;
+        if (cap) bal += interest; else accrued += interest;
+        if (k < n - 1 && add > 0) { bal += add; deposited += add; }
+      }
+      var gross = cap ? bal - deposited : accrued;
+      var tax = taxed ? gross * 0.13 : 0;
+      var total = (cap ? bal : bal + accrued) - tax;
+      var f = function (x) { return SC.fmt(x, 2) + ' Br'; };
+      el('vk-income').textContent = f(gross - tax);
+      el('vk-deposited').textContent = f(deposited);
+      el('vk-gross').textContent = f(gross);
+      el('vk-taxsum').textContent = taxed ? '−' + f(tax) : 'не удерживается';
+      el('vk-total').textContent = f(total);
+      el('vk-eff').textContent = deposited > 0 ? SC.fmt((gross - tax) / deposited * 100, 2) + ' % за ' + n + ' мес.' : '—';
+    }
+    ['vk-sum', 'vk-rate', 'vk-term', 'vk-add', 'vk-cap', 'vk-tax'].forEach(function (id) { el(id).addEventListener('input', calc); });
+    calc();
+  });
+})();
+</script>

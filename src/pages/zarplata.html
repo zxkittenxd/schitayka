@@ -1,0 +1,131 @@
+<nav class="crumbs"><a href="index.html">Считайка</a> → Зарплата</nav>
+<section class="hero">
+<span class="badge">● Ставки и вычеты 2026 года</span>
+<h1>Калькулятор зарплаты в Беларуси — 2026</h1>
+<p class="lead">Переведите оклад «грязными» в сумму «на руки» — или наоборот, узнайте, какой оклад нужно просить на собеседовании. Учтены подоходный налог 13%, взнос ФСЗН 1% и стандартные вычеты 2026 года.</p>
+<p class="updated">Актуально для 2026 года · проверено по данным МНС · пересборка {{BUILD_DATE}}</p>
+</section>
+
+<div class="calc">
+<div class="card">
+<div class="seg" role="tablist" aria-label="Направление расчёта">
+<button type="button" id="mode-toNet" class="on">Грязными → на руки</button>
+<button type="button" id="mode-toGross">На руки → грязными</button>
+</div>
+<div class="field"><label for="zp-sum" id="zp-sum-label">Оклад до налогов (Br, в месяц)</label><input type="number" id="zp-sum" value="2000" min="0" step="any" inputmode="decimal"></div>
+<div class="field"><label for="zp-children">Дети до 18 лет / иждивенцы</label><select id="zp-children"><option value="0">нет</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select><div class="hint">Вычет 63 ₽ на каждого; 120 ₽ — если детей двое и более или вы одинокий родитель.</div></div>
+<div class="check"><input type="checkbox" id="zp-single"><label for="zp-single">Одинокий родитель / вдова (вдовец) / опекун — вычет 120 ₽ на ребёнка</label></div>
+<div class="field"><label for="zp-personal">Личный стандартный вычет</label><select id="zp-personal">
+<option value="std216" selected>Обычный — 216 ₽ (при доходе до 1 308 ₽/мес)</option>
+<option value="inv306">Инвалидность I–II группы и др. — 306 ₽</option>
+<option value="young860">Молодой специалист / рабочий — 860 ₽</option>
+<option value="none">Без личного вычета</option>
+</select></div>
+<details class="faq ui-details"><summary>Дополнительно: затраты нанимателя</summary><div class="faq-a">
+<div class="field"><label for="zp-bgs">Тариф Белгосстраха, % (обычно 0,1–1%)</label><input type="number" id="zp-bgs" value="0.6" min="0" max="5" step="0.1" inputmode="decimal"><div class="hint">ФСЗН за работника наниматель платит сверх оклада: 34% + страхование от несчастных случаев.</div></div>
+</div></details>
+</div>
+
+<div>
+<div class="result">
+<div class="lbl" id="zp-big-label">На руки</div>
+<div class="big" id="zp-big">—</div>
+</div>
+<div class="card" style="margin-top:14px">
+<div class="kv"><span>Начислено (оклад)</span><b id="r-gross">—</b></div>
+<div class="kv"><span>ФСЗН, 1% (удерживается)</span><b id="r-fszn">—</b></div>
+<div class="kv"><span>Стандартные вычеты</span><b id="r-ded">—</b></div>
+<div class="kv"><span>Налоговая база</span><b id="r-base">—</b></div>
+<div class="kv"><span>Подоходный налог, 13%</span><b id="r-tax">—</b></div>
+<div class="kv"><span><strong>На руки</strong></span><b id="r-net">—</b></div>
+</div>
+<div class="card" style="margin-top:14px">
+<h3 style="margin-top:0">Сколько вы стоите нанимателю</h3>
+<div class="kv"><span>ФСЗН, 34% (сверх оклада)</span><b id="r-emp-fszn">—</b></div>
+<div class="kv"><span>Белгосстрах</span><b id="r-emp-bgs">—</b></div>
+<div class="kv"><span><strong>Полные затраты</strong></span><b id="r-emp-total">—</b></div>
+</div>
+<div class="note" id="zp-progressive" hidden>⚠️ Годовой доход выше 350 000 ₽: с превышения применяется ставка 25% (свыше 600 000 ₽ — 30%). Калькулятор считает по базовой ставке 13% — повышенный налог налоговая пересчитает по итогам года.</div>
+</div>
+</div>
+
+<h2>Частые вопросы</h2>
+<details class="faq"><summary>Как считается зарплата «на руки» в Беларуси?</summary><div class="faq-a"><p>Из оклада удерживают 1% в ФСЗН, затем применяют стандартные вычеты и с остатка считают подоходный налог 13%. Пример для 2026 года: оклад 1 200 ₽ → ФСЗН 12 ₽ → вычет 216 ₽ (доход не выше 1 308 ₽) → база 972 ₽ → налог 126,36 ₽ → <strong>на руки 1 061,64 ₽</strong>. При окладе 2 000 ₽ личный вычет уже не положен: ФСЗН 20 ₽, налог 257,40 ₽, <strong>на руки 1 722,60 ₽</strong>.</p></div></details>
+<details class="faq"><summary>Какие стандартные вычеты действуют в 2026 году?</summary><div class="faq-a"><p>По данным МНС: на себя — 216 ₽/мес при доходе не выше 1 308 ₽/мес; на ребёнка до 18 лет или иждивенца — 63 ₽; одинокому родителю, вдове (вдовцу), опекуну, а также родителям двоих и более детей — 120 ₽ на каждого ребёнка; инвалидам I–II группы, чернобыльцам и др. — 306 ₽; молодым специалистам — 860 ₽. Источник: <a href="https://nalog.gov.by/news/34206/" rel="nofollow noopener" target="_blank">разъяснение МНС</a>.</p></div></details>
+<details class="faq"><summary>Что с прогрессивной шкалой подоходного налога?</summary><div class="faq-a"><p>С 2026 года: 13% — с годового дохода до 350 000 ₽; 25% — с части от 350 000 до 600 000 ₽; 30% — с превышения 600 000 ₽. Для дивидендов — 13% до 350 000 ₽ и 25% сверх. Порог для 25% поднят с 220 тыс. (2025) до 350 тыс. ₽. Это касается очень высоких доходов: для 98% работающих ставка остаётся 13%. Источники: <a href="https://nalog.gov.by/news/34207/" rel="nofollow noopener" target="_blank">МНС</a>, <a href="https://president.gov.by/ru/events/utverzdeny-izmenenia-nalogovogo-zakonodatel-stva" rel="nofollow noopener" target="_blank">портал Президента</a>.</p></div></details>
+<details class="faq"><summary>Почему для одной суммы «на руки» бывает два оклада?</summary><div class="faq-a"><p>Из-за порога вычета: при доходе чуть выше 1 308 ₽ личный вычет 216 ₽ пропадает, и «на руки» может кратковременно просесть. Поэтому в узком диапазоне одной сумме netto соответствуют два значения gross. Режим «на руки → грязными» возвращает меньший из подходящих окладов.</p></div></details>
+<details class="faq"><summary>Что калькулятор не учитывает?</summary><div class="faq-a"><p>Профсоюзные взносы, алименты и удержания по исполнительным листам, социальные и имущественные вычеты (платное обучение, страхование, строительство), льготы резидентов ПВТ, районные надбавки и премии со сложной структурой. Для точного расчёта в нестандартной ситуации — к бухгалтеру.</p></div></details>
+
+<div class="related">
+<a href="kurs-valjut.html">💱 Курсы валют НБРБ</a>
+<a href="kredit.html">🏦 Кредитный калькулятор</a>
+<a href="vklad.html">📈 Калькулятор вклада</a>
+<a href="posylka.html">📦 Пошлина на посылку</a>
+</div>
+
+<script>
+(function () {
+  function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  ready(function () {
+    var SC = window.SC;
+    var mode = 'toNet';
+    var el = function (id) { return document.getElementById(id); };
+    var inputs = ['zp-sum', 'zp-children', 'zp-single', 'zp-personal', 'zp-bgs'];
+
+    function deductions(gross) {
+      var personalSel = el('zp-personal').value;
+      var personal = 0;
+      if (personalSel === 'std216') personal = gross <= 1308 ? 216 : 0;
+      else if (personalSel === 'inv306') personal = 306;
+      else if (personalSel === 'young860') personal = 860;
+      var kids = parseInt(el('zp-children').value, 10) || 0;
+      var perKid = (el('zp-single').checked || kids >= 2) ? 120 : 63;
+      return personal + kids * perKid;
+    }
+    function fromGross(gross) {
+      var fszn = gross * 0.01;
+      var ded = deductions(gross);
+      var base = Math.max(0, gross - fszn - ded);
+      var tax = base * 0.13;
+      return { gross: gross, fszn: fszn, ded: ded, base: base, tax: tax, net: gross - fszn - tax };
+    }
+    function grossForNet(net) {
+      var lo = Math.max(0, net), hi = net * 1.5 + 3000;
+      for (var i = 0; i < 90; i++) {
+        var mid = (lo + hi) / 2;
+        if (fromGross(mid).net < net) lo = mid; else hi = mid;
+      }
+      return (lo + hi) / 2;
+    }
+    function calc() {
+      var v = SC.parse(el('zp-sum').value);
+      var r = mode === 'toNet' ? fromGross(v) : fromGross(grossForNet(v));
+      var f = function (x) { return SC.fmt(x, 2) + ' Br'; };
+      el('zp-big').textContent = mode === 'toNet' ? f(r.net) : f(r.gross);
+      el('zp-big-label').textContent = mode === 'toNet' ? 'На руки' : 'Нужный оклад (грязными)';
+      el('r-gross').textContent = f(r.gross);
+      el('r-fszn').textContent = '−' + f(r.fszn);
+      el('r-ded').textContent = f(r.ded);
+      el('r-base').textContent = f(r.base);
+      el('r-tax').textContent = '−' + f(r.tax);
+      el('r-net').textContent = f(r.net);
+      var bgsRate = SC.parse(el('zp-bgs').value) / 100;
+      var empFszn = r.gross * 0.34, empBgs = r.gross * bgsRate;
+      el('r-emp-fszn').textContent = f(empFszn);
+      el('r-emp-bgs').textContent = f(empBgs);
+      el('r-emp-total').textContent = f(r.gross + empFszn + empBgs);
+      el('zp-progressive').hidden = r.gross * 12 <= 350000;
+    }
+    el('mode-toNet').addEventListener('click', function () {
+      mode = 'toNet'; this.classList.add('on'); el('mode-toGross').classList.remove('on');
+      el('zp-sum-label').textContent = 'Оклад до налогов (Br, в месяц)'; calc();
+    });
+    el('mode-toGross').addEventListener('click', function () {
+      mode = 'toGross'; this.classList.add('on'); el('mode-toNet').classList.remove('on');
+      el('zp-sum-label').textContent = 'Желаемая сумма на руки (Br, в месяц)'; calc();
+    });
+    inputs.forEach(function (id) { el(id).addEventListener('input', calc); });
+    calc();
+  });
+})();
+</script>

@@ -1,0 +1,107 @@
+<nav class="crumbs"><a href="index.html">Считайка</a> → Посылки</nav>
+<section class="hero">
+<span class="badge">● Правила на декабрь 2026</span>
+<h1>Пошлина на посылку в Беларусь — калькулятор</h1>
+<p class="lead">Заказываете на AliExpress, Poizon, у байеров или в зарубежных магазинах? Проверьте до покупки, попадёт ли посылка под таможенную пошлину: лимит — <strong>200 € и 31 кг</strong> на одно отправление.</p>
+<p class="updated">Пересчёт по курсу НБРБ на <span data-rates-date>{{RATES_DATE_ISO}}</span> · пересборка {{BUILD_DATE}}</p>
+</section>
+
+<div class="calc">
+<div class="card">
+<div class="field"><label for="ps-value">Стоимость товара</label><input type="number" id="ps-value" value="250" min="0" step="any" inputmode="decimal"><div class="hint">Цена товара без доставки (по документам продавца).</div></div>
+<div class="field"><label for="ps-cur">Валюта стоимости</label><select id="ps-cur">
+<option value="EUR" selected>EUR — евро</option>
+<option value="USD">USD — доллар США</option>
+<option value="BYN">BYN — белорусский рубль</option>
+<option value="RUB">RUB — российский рубль</option>
+<option value="CNY">CNY — юань</option>
+</select></div>
+<div class="field"><label for="ps-weight">Вес брутто, кг</label><input type="number" id="ps-weight" value="5" min="0" step="0.1" inputmode="decimal"><div class="hint">Вес с упаковкой — так считает таможня.</div></div>
+<div class="note">Действует Решение Совета ЕЭК № 107: беспошлинно — до 200 € <strong>и</strong> до 31 кг. Превысили хотя бы один параметр — будет пошлина. Реформа «5% + НДС со всей стоимости», которую планировали на июль 2026, в силу не вступила и отложена.</div>
+</div>
+<div>
+<div class="result">
+<div class="lbl">Вердикт</div>
+<div id="ps-verdict" style="margin:6px 0"><span class="ok-badge">Пошлины нет 🎉</span></div>
+<div class="big" id="ps-total">0,00 Br</div>
+<div class="small muted" id="ps-total-label">доплатить таможне (пошлина + сбор)</div>
+</div>
+<div class="card" style="margin-top:14px">
+<div class="kv"><span>Стоимость в евро по курсу НБРБ</span><b id="ps-eur">—</b></div>
+<div class="kv"><span>Превышение по стоимости (свыше 200 €)</span><b id="ps-over-value">—</b></div>
+<div class="kv"><span>Превышение по весу (свыше 31 кг)</span><b id="ps-over-weight">—</b></div>
+<div class="kv"><span>Пошлина: 15% с превышения, мин. 2 €/кг перевеса</span><b id="ps-duty-eur">—</b></div>
+<div class="kv"><span>Пошлина в рублях</span><b id="ps-duty-byn">—</b></div>
+<div class="kv"><span>Таможенный сбор за оформление</span><b id="ps-fee">—</b></div>
+</div>
+<p class="small muted">Таможня пересчитывает стоимость по курсу НБРБ на дату регистрации посылки на складе, а не на дату заказа — итог может слегка отличаться от расчёта по сегодняшнему курсу.</p>
+</div>
+</div>
+
+<h2>Примеры расчёта</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th>Посылка</th><th>Что превышено</th><th>Расчёт</th><th class="num">Пошлина</th></tr></thead>
+<tbody>
+<tr><td>150 €, 5 кг</td><td>ничего</td><td>—</td><td class="num">0 €</td></tr>
+<tr><td>300 €, 5 кг</td><td>стоимость на 100 €</td><td>100 × 15%</td><td class="num">15 €</td></tr>
+<tr><td>1 000 €, 10 кг</td><td>стоимость на 800 €</td><td>800 × 15%</td><td class="num">120 €</td></tr>
+<tr><td>150 €, 35 кг</td><td>вес на 4 кг</td><td>4 × 2 €</td><td class="num">8 €</td></tr>
+<tr><td>300 €, 40 кг</td><td>оба лимита</td><td>max(100 × 15%; 9 × 2 €) = max(15; 18)</td><td class="num">18 €</td></tr>
+</tbody>
+</table>
+</div>
+<p class="small muted">При пошлине добавляется таможенный сбор за совершение таможенных операций — 10 BYN (Указ Президента № 443). Оплатить можно через ЕРИП; посылки Белпочты — при получении.</p>
+
+<h2>Частые вопросы</h2>
+<details class="faq"><summary>Какие лимиты действуют в конце 2026 года?</summary><div class="faq-a"><p>Для посылок из-за пределов ЕАЭС (Китай, США, ЕС и т.д.): без пошлины — стоимость до 200 € и вес до 31 кг на одно отправление (приложение к Решению Совета ЕЭК № 107). При превышении любого из лимитов — 15% от стоимостного превышения, но не менее 2 € за каждый килограмм весового превышения; если превышены оба, берётся большая сумма. Планировавшуюся с 1 июля 2026 реформу для товаров электронной торговли (5% + НДС со всей стоимости) отложили — следите за новостями <a href="https://customs.gov.by/" rel="nofollow noopener" target="_blank">ГТК РБ</a> и <a href="https://eec.eaeunion.org/" rel="nofollow noopener" target="_blank">ЕЭК</a>.</p></div></details>
+<details class="faq"><summary>А если посылка из России или Казахстана?</summary><div class="faq-a"><p>Товары, которые пересылаются между странами ЕАЭС (Россия, Казахстан, Армения, Кыргызстан) и уже выпущены в свободное обращение, таможенной пошлиной для личного пользования не облагаются. Лимит 200 €/31 кг касается отправлений из третьих стран — например, заказов с AliExpress или американских магазинов через мейлфорвардеров.</p></div></details>
+<details class="faq"><summary>Можно ли разбить заказ на две посылки по 150 €?</summary><div class="faq-a"><p>Лимит считается на одно отправление, поэтому раздельные посылки проходят отдельно. Но если несколько посылок идут одновременно одному получателю от одного отправителя, таможня вправе объединить их и рассматривать как одну партию. Разнос по времени и разным продавцам снижает риск, но «серые» схемы дробления коммерческих партий — это уже нарушение.</p></div></details>
+<details class="faq"><summary>Как и в какой валюте платить?</summary><div class="faq-a"><p>Пошлина начисляется в евро, а платится в белорусских рублях по курсу НБРБ на дату регистрации таможенной декларации. Белпочта включает платёж в сумму при получении (или предлагает оплатить через ЕРИП), для отправлений перевозчиком приходит уведомление с реквизитами. Плюс таможенный сбор 10 BYN за оформление.</p></div></details>
+<details class="faq"><summary>Считается ли доставка в стоимость?</summary><div class="faq-a"><p>Для почтовых отправлений таможня ориентируется на стоимость товара по документам (инвойс, скриншот заказа). Стоимость пересылки в стоимостную норму для МПО, как правило, не включается, но при заниженной цене в документах таможня может запросить подтверждение оплаты и определить стоимость сама. Указывайте реальную цену — занижение ведёт к задержкам и пересмотру.</p></div></details>
+
+<div class="related">
+<a href="kurs-valjut.html">💱 Курсы валют НБРБ</a>
+<a href="zarplata.html">💼 Зарплата «на руки»</a>
+<a href="kredit.html">🏦 Кредитный калькулятор</a>
+<a href="vklad.html">📈 Калькулятор вклада</a>
+</div>
+
+<script>
+(function () {
+  function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  ready(function () {
+    var SC = window.SC;
+    var el = function (id) { return document.getElementById(id); };
+    var FEE_BYN = 10;
+    function calc() {
+      var v = SC.parse(el('ps-value').value);
+      var w = SC.parse(el('ps-weight').value);
+      var cur = el('ps-cur').value;
+      var eurPerUnit = SC.perUnit('EUR');
+      var curPerUnit = SC.perUnit(cur);
+      if (!isFinite(eurPerUnit) || !isFinite(curPerUnit) || eurPerUnit === 0) return;
+      var eur = v * curPerUnit / eurPerUnit;
+      var bynPerEur = eurPerUnit;
+      var overV = Math.max(0, eur - 200);
+      var overW = Math.max(0, w - 31);
+      var duty = Math.max(overV * 0.15, overW * 2);
+      var hasDuty = duty > 0;
+      var dutyByn = duty * bynPerEur;
+      var fee = hasDuty ? FEE_BYN : 0;
+      el('ps-eur').textContent = SC.fmt(eur, 2) + ' €';
+      el('ps-over-value').textContent = overV > 0 ? '+' + SC.fmt(overV, 2) + ' €' : 'нет';
+      el('ps-over-weight').textContent = overW > 0 ? '+' + SC.fmt(overW, 1) + ' кг' : 'нет';
+      el('ps-duty-eur').textContent = SC.fmt(duty, 2) + ' €';
+      el('ps-duty-byn').textContent = SC.fmt(dutyByn, 2) + ' Br';
+      el('ps-fee').textContent = hasDuty ? SC.fmt(fee, 2) + ' Br' : 'нет';
+      el('ps-verdict').innerHTML = hasDuty ? '<span class="bad-badge">Будет пошлина</span>' : '<span class="ok-badge">Пошлины нет 🎉</span>';
+      el('ps-total').textContent = SC.fmt(dutyByn + fee, 2) + ' Br';
+      el('ps-total-label').textContent = hasDuty ? 'доплатить таможне (пошлина + сбор 10 Br)' : 'доплачивать таможне не придётся';
+    }
+    ['ps-value', 'ps-cur', 'ps-weight'].forEach(function (id) { el(id).addEventListener('input', calc); });
+    document.addEventListener('sc:rates', calc);
+    calc();
+  });
+})();
+</script>

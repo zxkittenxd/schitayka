@@ -1,0 +1,36 @@
+<section class="hero">
+<span class="badge">● Данные НБРБ · сборка обновлена {{BUILD_DATE}}</span>
+<h1>Считайка — деньги по-белорусски</h1>
+<p class="lead">Официальные курсы валют, зарплата «на руки», кредиты, вклады и пошлины на посылки — пять точных калькуляторов для Беларуси. Бесплатно, без регистрации и рекламы казино. Работает прямо в браузере.</p>
+</section>
+
+<div class="rate-strip" aria-label="Официальные курсы НБРБ на {{RATES_DATE}}">
+<div class="rate-card"><div class="cur"><span>🇺🇸 1 USD</span>{{MINI_USD}}</div><div class="val num" data-rate-card="USD">{{USD_RATE}}</div>{{USD_DELTA}} <span class="muted small">BYN</span></div>
+<div class="rate-card"><div class="cur"><span>🇪🇺 1 EUR</span>{{MINI_EUR}}</div><div class="val num" data-rate-card="EUR">{{EUR_RATE}}</div>{{EUR_DELTA}} <span class="muted small">BYN</span></div>
+<div class="rate-card"><div class="cur"><span>🇷🇺 100 RUB</span>{{MINI_RUB}}</div><div class="val num" data-rate-card="RUB">{{RUB_RATE}}</div>{{RUB_DELTA}} <span class="muted small">BYN</span></div>
+<div class="rate-card"><div class="cur"><span>🇨🇳 10 CNY</span></div><div class="val num" data-rate-card="CNY">{{CNY_RATE}}</div>{{CNY_DELTA}} <span class="muted small">BYN</span></div>
+<div class="rate-card"><div class="cur"><span>🇵🇱 10 PLN</span></div><div class="val num" data-rate-card="PLN">{{PLN_RATE}}</div>{{PLN_DELTA}} <span class="muted small">BYN</span></div>
+</div>
+<p class="small muted">Официальный курс Нацбанка на <span data-rates-date>{{RATES_DATE_ISO}}</span> · <a href="kurs-valjut.html">все 30 валют, графики и конвертер →</a></p>
+
+<h2>Калькуляторы</h2>
+<div class="grid cols-3">
+<a class="card card-link" href="zarplata.html"><span class="icon">💼</span><h3>Зарплата 2026</h3><p>Из «грязными» в «на руки» и обратно: подоходный 13%, ФСЗН 1%, вычеты 216 и 63 руб.</p></a>
+<a class="card card-link" href="kredit.html"><span class="icon">🏦</span><h3>Кредит</h3><p>Аннуитетный и дифференцированный платёж, переплата и полный график по месяцам.</p></a>
+<a class="card card-link" href="vklad.html"><span class="icon">📈</span><h3>Вклад</h3><p>Доход по депозиту с капитализацией и пополнениями, с учётом налога на проценты.</p></a>
+<a class="card card-link" href="posylka.html"><span class="icon">📦</span><h3>Пошлина на посылку</h3><p>Лимит 200 € и 31 кг: узнайте до заказа, придётся ли платить таможне, и сколько.</p></a>
+<a class="card card-link" href="kurs-valjut.html"><span class="icon">💱</span><h3>Конвертер валют</h3><p>BYN ↔ 30 валют по официальному курсу НБРБ, таблицы и графики за 120 дней.</p></a>
+</div>
+
+<h2>Почему цифрам можно верить</h2>
+<div class="grid cols-3">
+<div class="card"><span class="icon">🏛️</span><h3>Официальные источники</h3><p>Курсы — <a href="https://api.nbrb.by/" rel="nofollow noopener" target="_blank">API Нацбанка РБ</a>. Налоги — <a href="https://nalog.gov.by/" rel="nofollow noopener" target="_blank">МНС</a>, пошлины — решения ЕЭК и <a href="https://customs.gov.by/" rel="nofollow noopener" target="_blank">ГТК</a>. Никаких «примерно».</p></div>
+<div class="card"><span class="icon">🤖</span><h3>Автообновление</h3><p>Робот на GitHub Actions пересобирает сайт дважды в день и берёт свежий курс НБРБ, а браузер дополнительно подтягивает курс вживую при открытии страницы.</p></div>
+<div class="card"><span class="icon">🔓</span><h3>Открытый код</h3><p>Все формулы и исходники <a href="https://github.com/zxkittenxd/schitayka" rel="noopener" target="_blank">на GitHub</a>. Нашли ошибку — откройте issue, исправим в тот же день.</p></div>
+</div>
+
+<h2>Частые вопросы</h2>
+<details class="faq"><summary>Это правда бесплатно?</summary><div class="faq-a"><p>Да. Сайт статический, хостится на бесплатном GitHub Pages, данные берутся из открытого API Нацбанка. Регистрация не нужна, все расчёты происходят в вашем браузере — мы ничего не собираем и никуда не отправляем.</p></div></details>
+<details class="faq"><summary>Откуда курсы и как часто они обновляются?</summary><div class="faq-a"><p>Официальный курс НБРБ устанавливается ежедневно и действует со следующего календарного дня. Сайт автоматически пересобирается дважды в сутки, а при открытии страницы браузер дополнительно запрашивает актуальные данные напрямую из api.nbrb.by. Курс обмена в банках отличается от официального — смотрите табло банка.</p></div></details>
+<details class="faq"><summary>Расчёты калькуляторов — это консультация?</summary><div class="faq-a"><p>Нет, сервис справочный. Формулы стандартные (аннуитет, подоходный налог РБ, пошлины ЕЭК), но точные суммы в вашем случае может отличаться: льготы, договоры, округления бухгалтерии. Перед важными решениями сверяйтесь с банком, бухгалтерией или МНС.</p></div></details>
+<details class="faq"><summary>Работает на телефоне?</summary><div class="faq-a"><p>Да, сайт лёгкий и адаптивный: никаких тяжёлых библиотек, страницы весят десятки килобайт и открываются даже на слабом мобильном интернете. Добавьте страницу в закладки — курсы всегда под рукой.</p></div></details>

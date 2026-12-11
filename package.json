@@ -1,0 +1,13 @@
+{
+  "name": "schitayka",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Считайка — калькуляторы и курсы валют для Беларуси. Статический сайт с автообновлением данных НБРБ.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

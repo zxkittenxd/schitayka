@@ -1,0 +1,48 @@
+name: Автообновление курсов НБРБ
+
+on:
+  schedule:
+    - cron: '20 4 * * *'   # 07:20 по Минску — свежие курсы к утру
+    - cron: '40 16 * * *'  # 19:40 по Минску — курсы, установленные НБРБ днём
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Сборка сайта со свежими курсами НБРБ
+        run: node scripts/build.mjs
+        env:
+          BASE_URL: https://zxkittenxd.github.io/schitayka
+
+      - name: Коммит обновлённых данных
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "Данные не изменились — коммит не нужен"
+          else
+            git commit -m "data: курсы НБРБ $(date -u +%F)"
+            git push
+          fi
+
+      - name: Пинг IndexNow — Яндекс и Bing узнают об обновлении
+        continue-on-error: true
+        run: |
+          sleep 75
+          node -e 'const p=require("./docs/indexnow-urls.json");fetch("https://yandex.com/indexnow",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(p)}).then(r=>console.log("IndexNow:",r.status)).catch(e=>{console.log(e.message);process.exit(1)});'

@@ -1,0 +1,109 @@
+<nav class="crumbs"><a href="index.html">Считайка</a> → Кредит</nav>
+<section class="hero">
+<span class="badge">● Аннуитет и дифференцированный</span>
+<h1>Кредитный калькулятор</h1>
+<p class="lead">Ежемесячный платёж, переплата и полный график погашения — по стандартным формулам белорусских банков. Сравните аннуитетные и дифференцированные платежи до похода в банк.</p>
+<p class="updated">Расчёт в BYN · пересборка {{BUILD_DATE}}</p>
+</section>
+
+<div class="calc">
+<div class="card">
+<div class="seg" aria-label="Тип платежей">
+<button type="button" id="kr-ann" class="on">Аннуитетный</button>
+<button type="button" id="kr-diff">Дифференцированный</button>
+</div>
+<div class="field"><label for="kr-sum">Сумма кредита, Br</label><input type="number" id="kr-sum" value="10000" min="1" step="any" inputmode="decimal"></div>
+<div class="field"><label for="kr-rate">Ставка, % годовых</label><input type="number" id="kr-rate" value="14" min="0" max="200" step="0.1" inputmode="decimal"></div>
+<div class="field"><label for="kr-term">Срок, месяцев</label><input type="number" id="kr-term" value="36" min="1" max="600" step="1" inputmode="numeric"><div class="hint">36 мес = 3 года. Максимум для расчёта — 600 месяцев.</div></div>
+<div class="note">Калькулятор считает только проценты и основной долг. Комиссии, страховки и платные услуги увеличивают реальную стоимость — смотрите <strong>полную процентную ставку</strong> в договоре.</div>
+</div>
+<div>
+<div class="result">
+<div class="lbl" id="kr-big-label">Ежемесячный платёж</div>
+<div class="big" id="kr-big">—</div>
+<div class="small muted" id="kr-range"></div>
+</div>
+<div class="card" style="margin-top:14px">
+<div class="kv"><span>Всего выплатите банку</span><b id="kr-total">—</b></div>
+<div class="kv"><span>Переплата (проценты)</span><b id="kr-over">—</b></div>
+<div class="kv"><span>Переплата, % от суммы</span><b id="kr-overpct">—</b></div>
+</div>
+</div>
+</div>
+
+<details class="faq ui-details" style="margin-top:18px"><summary>📅 Показать график платежей по месяцам</summary><div class="faq-a">
+<div class="table-scroll"><table id="kr-schedule">
+<thead><tr><th>Мес.</th><th class="num">Платёж</th><th class="num">Основной долг</th><th class="num">Проценты</th><th class="num">Остаток</th></tr></thead>
+<tbody></tbody>
+</table></div>
+</div></details>
+
+<h2>Частые вопросы</h2>
+<details class="faq"><summary>Чем аннуитетный платёж отличается от дифференцированного?</summary><div class="faq-a"><p>Аннуитетный — одинаковая сумма каждый месяц: сначала в платеже преобладают проценты, к концу — основной долг. Дифференцированный — основной долг делится равными частями, проценты начисляются на остаток, поэтому первый платёж самый большой, а дальше платежи уменьшаются. При одинаковой ставке и сроке дифференцированный дешевле по переплате, но тяжелее в первые месяцы. Большинство банков Беларуси по потребительским кредитам используют аннуитет.</p></div></details>
+<details class="faq"><summary>Как считается аннуитетный платёж?</summary><div class="faq-a"><p>Платёж = S × i / (1 − (1 + i)⁻ⁿ), где S — сумма кредита, i — месячная ставка (годовая / 12 / 100), n — срок в месяцах. Например, 10 000 Br под 14% на 36 месяцев: i = 0,011667, платёж ≈ 341,8 Br, всего ≈ 12 304 Br, переплата ≈ 2 304 Br. Банк может округлять платёж до копеек — расхождение в пару рублей за весь срок нормально.</p></div></details>
+<details class="faq"><summary>Почему банк насчитал иначе?</summary><div class="faq-a"><p>Банк может использовать фактическое число дней в месяце (365/366), включать страховку и комиссии в тело кредита, применять льготный период или переменную ставку (например, привязку к ставке рефинансирования). Этот калькулятор — базовый сценарий с фиксированной ставкой и равными месяцами. Ориентир для сравнения предложений, а не замена банковскому графику.</p></div></details>
+<details class="faq"><summary>Как уменьшить переплату?</summary><div class="faq-a"><p>Сокращайте срок, а не платёж; делайте досрочные погашения в первые месяцы (при аннуитете именно тогда в платеже больше всего процентов); сравнивайте полную процентную ставку, а не рекламную. Досрочное погашение этот калькулятор не моделирует — запросите у банка новый график после каждого досрочного взноса.</p></div></details>
+
+<div class="related">
+<a href="vklad.html">📈 Калькулятор вклада</a>
+<a href="zarplata.html">💼 Зарплата «на руки»</a>
+<a href="kurs-valjut.html">💱 Курсы валют НБРБ</a>
+<a href="posylka.html">📦 Пошлина на посылку</a>
+</div>
+
+<script>
+(function () {
+  function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  ready(function () {
+    var SC = window.SC;
+    var type = 'ann';
+    var el = function (id) { return document.getElementById(id); };
+    function calc() {
+      var S = SC.parse(el('kr-sum').value);
+      var rate = SC.parse(el('kr-rate').value);
+      var n = Math.min(600, Math.max(1, Math.round(SC.parse(el('kr-term').value))));
+      if (S <= 0) return;
+      var i = rate / 1200;
+      var rows = [], total = 0, bal = S, first = 0, last = 0;
+      for (var m = 1; m <= n; m++) {
+        var interest = bal * i, pay, principal;
+        if (type === 'ann') {
+          pay = i > 0 ? S * i / (1 - Math.pow(1 + i, -n)) : S / n;
+          principal = pay - interest;
+          if (m === n) { principal = bal; pay = principal + interest; }
+        } else {
+          principal = S / n;
+          if (m === n) principal = bal;
+          pay = principal + interest;
+        }
+        bal = Math.max(0, bal - principal);
+        total += pay;
+        if (m === 1) first = pay;
+        if (m === n) last = pay;
+        rows.push([m, pay, principal, interest, bal]);
+      }
+      var f = function (x) { return SC.fmt(x, 2) + ' Br'; };
+      if (type === 'ann') {
+        el('kr-big-label').textContent = 'Ежемесячный платёж';
+        el('kr-big').textContent = f(first);
+        el('kr-range').textContent = 'одинаковый все ' + n + ' мес.';
+      } else {
+        el('kr-big-label').textContent = 'Первый платёж';
+        el('kr-big').textContent = f(first);
+        el('kr-range').textContent = 'далее уменьшается до ' + f(last) + ' в последний месяц';
+      }
+      el('kr-total').textContent = f(total);
+      el('kr-over').textContent = f(total - S);
+      el('kr-overpct').textContent = SC.fmt((total - S) / S * 100, 1) + ' %';
+      var tbody = el('kr-schedule').querySelector('tbody');
+      tbody.innerHTML = rows.map(function (r) {
+        return '<tr><td>' + r[0] + '</td><td class="num">' + SC.fmt(r[1]) + '</td><td class="num">' + SC.fmt(r[2]) + '</td><td class="num">' + SC.fmt(r[3]) + '</td><td class="num">' + SC.fmt(r[4]) + '</td></tr>';
+      }).join('');
+    }
+    el('kr-ann').addEventListener('click', function () { type = 'ann'; this.classList.add('on'); el('kr-diff').classList.remove('on'); calc(); });
+    el('kr-diff').addEventListener('click', function () { type = 'diff'; this.classList.add('on'); el('kr-ann').classList.remove('on'); calc(); });
+    ['kr-sum', 'kr-rate', 'kr-term'].forEach(function (id) { el(id).addEventListener('input', calc); });
+    calc();
+  });
+})();
+</script>

@@ -1,0 +1,79 @@
+<nav class="crumbs"><a href="index.html">Считайка</a> → Курсы валют</nav>
+<section class="hero">
+<span class="badge">● Официальный курс НБРБ</span>
+<h1>Курс валют НБРБ на {{RATES_DATE}}</h1>
+<p class="lead">Официальные курсы Нацбанка Беларуси: доллар, евро, российский рубль, юань и ещё 26 валют. Таблица обновляется автоматически дважды в день, графики — за последние 120 дней.</p>
+<p class="updated">Данные на <span data-rates-date>{{RATES_DATE_ISO}}</span> · последняя пересборка {{BUILD_DATE}}</p>
+</section>
+
+<div class="card" id="converter">
+<h2 style="margin-top:0">Конвертер валют</h2>
+<div class="grid cols-3">
+<div class="field"><label for="conv-amount">Сумма</label><input type="number" id="conv-amount" value="100" min="0" step="any" inputmode="decimal"></div>
+<div class="field"><label for="conv-from">Из валюты</label><select id="conv-from"><option value="BYN">🇧🇾 BYN — белорусский рубль</option>{{CONVERTER_OPTIONS}}</select></div>
+<div class="field"><label for="conv-to">В валюту</label><select id="conv-to"><option value="BYN">🇧🇾 BYN — белорусский рубль</option>{{CONVERTER_OPTIONS}}</select></div>
+</div>
+<p style="margin:6px 0 2px"><button class="btn" id="conv-swap" type="button" title="Поменять валюты местами">⇄ Поменять местами</button></p>
+<div class="result" style="margin-top:14px"><div class="lbl">Результат по курсу НБРБ</div><div class="big" id="conv-result">—</div><div class="small muted" id="conv-detail"></div></div>
+<p class="small muted">Пересчёт по официальному курсу Нацбанка. Курс покупки/продажи в кассе банка отличается — уточняйте на табло банка.</p>
+</div>
+
+<h2>Все валюты на {{RATES_DATE}}</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th>Валюта</th><th>Код</th><th class="num">Курс, BYN</th><th class="num">Изменение</th></tr></thead>
+<tbody>
+{{RATES_TABLE_ROWS}}
+</tbody>
+</table>
+</div>
+<p class="small muted">Изменение — к предыдущему дню. Для RUB, CNY, PLN и др. курс указан за масштабное количество единиц (например, 100 российских рублей) — так его публикует НБРБ.</p>
+
+<h2>Графики за 120 дней</h2>
+<div class="grid cols-3">
+<div class="card"><h3 style="margin-top:0">🇺🇸 Доллар США, BYN за 1 USD</h3>{{SPARK_USD}}</div>
+<div class="card"><h3 style="margin-top:0">🇪🇺 Евро, BYN за 1 EUR</h3>{{SPARK_EUR}}</div>
+<div class="card"><h3 style="margin-top:0">🇷🇺 Российский рубль, BYN за 100 RUB</h3>{{SPARK_RUB}}</div>
+</div>
+
+<h2>Частые вопросы</h2>
+<details class="faq"><summary>Чем официальный курс отличается от курса в обменнике?</summary><div class="faq-a"><p>Официальный курс НБРБ — учётный ориентир: по нему считают таможенные платежи, статистику и бухгалтерию. Банки продают валюту дороже официального курса, покупают — дешевле, зарабатывая на спреде. Для обмена наличных смотрите табло конкретного банка, а не эту таблицу.</p></div></details>
+<details class="faq"><summary>Когда НБРБ обновляет курс?</summary><div class="faq-a"><p>Нацбанк устанавливает официальные курсы ежедневно; новый курс публикуется днём и действует со следующего календарного дня. Наш сайт пересобирается автоматически утром и вечером, а при открытии страницы дополнительно запрашивает свежие данные напрямую из api.nbrb.by.</p></div></details>
+<details class="faq"><summary>Почему курс российского рубля указан за 100 рублей?</summary><div class="faq-a"><p>Так исторически публикует НБРБ: для валют с низкой стоимостью единицы используется масштаб (100 RUB, 10 CNY, 10 PLN, 1000 KZT и т.д.). В конвертере масштаб учитывается автоматически — считайте за одну единицу смело.</p></div></details>
+<details class="faq"><summary>Откуда берутся данные?</summary><div class="faq-a"><p>Из официального открытого API Национального банка Республики Беларусь (api.nbrb.by): ежедневные курсы и историческая динамика. Мы не модифицируем значения — только форматируем и показываем изменение к предыдущему дню.</p></div></details>
+
+<div class="related">
+<a href="posylka.html">📦 Пошлина на посылку</a>
+<a href="zarplata.html">💼 Зарплата «на руки»</a>
+<a href="vklad.html">📈 Калькулятор вклада</a>
+<a href="kredit.html">🏦 Кредитный калькулятор</a>
+</div>
+
+<script>
+(function () {
+  function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  ready(function () {
+    var SC = window.SC;
+    var amount = document.getElementById('conv-amount');
+    var from = document.getElementById('conv-from');
+    var to = document.getElementById('conv-to');
+    to.value = 'USD';
+    function calc() {
+      var a = SC.parse(amount.value);
+      var f = SC.perUnit(from.value), t = SC.perUnit(to.value);
+      var out = document.getElementById('conv-result');
+      var det = document.getElementById('conv-detail');
+      if (!isFinite(f) || !isFinite(t) || t === 0) { out.textContent = '—'; det.textContent = ''; return; }
+      var res = a * f / t;
+      out.textContent = SC.fmt(a, 2) + ' ' + from.value + ' = ' + SC.fmt(res, 2) + ' ' + to.value;
+      det.textContent = '1 ' + from.value + ' = ' + SC.fmt(f / t, 4) + ' ' + to.value + ' · курс НБРБ на ' + SC.ratesDate;
+    }
+    [amount, from, to].forEach(function (el) { el.addEventListener('input', calc); });
+    document.getElementById('conv-swap').addEventListener('click', function () {
+      var v = from.value; from.value = to.value; to.value = v; calc();
+    });
+    document.addEventListener('sc:rates', calc);
+    calc();
+  });
+})();
+</script>
