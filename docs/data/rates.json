@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18T00:00:00",
- "generated": "2026-12-18T20:48:29.749Z",
+ "date": "2026-12-19T00:00:00",
+ "generated": "2026-12-19T10:05:05.355Z",
  "rates": {
   "AUD": {
    "id": 440,
@@ -8,9 +8,9 @@
    "scale": 1,
    "rate": 1.9521,
    "perUnit": 1.9521,
-   "prev": 1.9487,
-   "delta": 0.0034,
-   "deltaPct": 0.174
+   "prev": 1.9521,
+   "delta": 0,
+   "deltaPct": 0
   },
   "AMD": {
    "id": 510,
@@ -18,9 +18,9 @@
    "scale": 1000,
    "rate": 8.4292,
    "perUnit": 0.0084292,
-   "prev": 8.479,
-   "delta": -0.0498,
-   "deltaPct": -0.587
+   "prev": 8.4292,
+   "delta": 0,
+   "deltaPct": 0
   },
   "BRL": {
    "id": 514,
@@ -28,9 +28,9 @@
    "scale": 10,
    "rate": 5.2741,
    "perUnit": 0.5274099999999999,
-   "prev": 5.2524,
-   "delta": 0.0217,
-   "deltaPct": 0.413
+   "prev": 5.2741,
+   "delta": 0,
+   "deltaPct": 0
   },
   "UAH": {
    "id": 449,
@@ -38,9 +38,9 @@
    "scale": 100,
    "rate": 6.6919,
    "perUnit": 0.066919,
-   "prev": 6.725,
-   "delta": -0.0331,
-   "deltaPct": -0.492
+   "prev": 6.6919,
+   "delta": 0,
+   "deltaPct": 0
   },
   "DKK": {
    "id": 450,
@@ -48,9 +48,9 @@
    "scale": 10,
    "rate": 4.3546,
    "perUnit": 0.43545999999999996,
-   "prev": 4.3624,
-   "delta": -0.0078,
-   "deltaPct": -0.179
+   "prev": 4.3546,
+   "delta": 0,
+   "deltaPct": 0
   },
   "AED": {
    "id": 513,
@@ -58,9 +58,9 @@
    "scale": 10,
    "rate": 8.2835,
    "perUnit": 0.82835,
-   "prev": 8.2805,
-   "delta": 0.003,
-   "deltaPct": 0.036
+   "prev": 8.2835,
+   "delta": 0,
+   "deltaPct": 0
   },
   "USD": {
    "id": 431,
@@ -68,9 +68,9 @@
    "scale": 1,
    "rate": 3.0421,
    "perUnit": 3.0421,
-   "prev": 3.041,
-   "delta": 0.0011,
-   "deltaPct": 0.036
+   "prev": 3.0421,
+   "delta": 0,
+   "deltaPct": 0
   },
   "VND": {
    "id": 512,
@@ -78,9 +78,9 @@
    "scale": 100000,
    "rate": 11.6477,
    "perUnit": 0.000116477,
-   "prev": 11.6661,
-   "delta": -0.0184,
-   "deltaPct": -0.158
+   "prev": 11.6477,
+   "delta": 0,
+   "deltaPct": 0
   },
   "EUR": {
    "id": 451,
@@ -88,9 +88,9 @@
    "scale": 1,
    "rate": 3.2553,
    "perUnit": 3.2553,
-   "prev": 3.2606,
-   "delta": -0.0053,
-   "deltaPct": -0.163
+   "prev": 3.2553,
+   "delta": 0,
+   "deltaPct": 0
   },
   "PLN": {
    "id": 452,
@@ -98,9 +98,9 @@
    "scale": 10,
    "rate": 7.3133,
    "perUnit": 0.73133,
-   "prev": 7.2982,
-   "delta": 0.0151,
-   "deltaPct": 0.207
+   "prev": 7.3133,
+   "delta": 0,
+   "deltaPct": 0
   },
   "JPY": {
    "id": 508,
@@ -108,9 +108,9 @@
    "scale": 100,
    "rate": 1.8784,
    "perUnit": 0.018784000000000002,
-   "prev": 1.8764,
-   "delta": 0.002,
-   "deltaPct": 0.107
+   "prev": 1.8784,
+   "delta": 0,
+   "deltaPct": 0
   },
   "INR": {
    "id": 511,
@@ -118,9 +118,9 @@
    "scale": 100,
    "rate": 3.2947,
    "perUnit": 0.032947000000000004,
-   "prev": 3.3012,
-   "delta": -0.0065,
-   "deltaPct": -0.197
+   "prev": 3.2947,
+   "delta": 0,
+   "deltaPct": 0
   },
   "IRR": {
    "id": 461,
@@ -128,9 +128,9 @@
    "scale": 100000,
    "rate": 0.15,
    "perUnit": 0.0000015,
-   "prev": 0.1503,
-   "delta": -0.0003,
-   "deltaPct": -0.2
+   "prev": 0.15,
+   "delta": 0,
+   "deltaPct": 0
   },
   "ISK": {
    "id": 453,
@@ -138,9 +138,9 @@
    "scale": 100,
    "rate": 2.3905,
    "perUnit": 0.023905,
-   "prev": 2.3903,
-   "delta": 0.0002,
-   "deltaPct": 0.008
+   "prev": 2.3905,
+   "delta": 0,
+   "deltaPct": 0
   },
   "CAD": {
    "id": 371,
@@ -148,9 +148,9 @@
    "scale": 1,
    "rate": 2.1047,
    "perUnit": 2.1047,
-   "prev": 2.1038,
-   "delta": 0.0009,
-   "deltaPct": 0.043
+   "prev": 2.1047,
+   "delta": 0,
+   "deltaPct": 0
   },
   "CNY": {
    "id": 462,
@@ -158,9 +158,9 @@
    "scale": 10,
    "rate": 4.5408,
    "perUnit": 0.45408,
-   "prev": 4.5402,
-   "delta": 0.0006,
-   "deltaPct": 0.013
+   "prev": 4.5408,
+   "delta": 0,
+   "deltaPct": 0
   },
   "KWD": {
    "id": 394,
@@ -168,9 +168,9 @@
    "scale": 1,
    "rate": 9.8291,
    "perUnit": 9.8291,
-   "prev": 9.8192,
-   "delta": 0.0099,
-   "deltaPct": 0.101
+   "prev": 9.8291,
+   "delta": 0,
+   "deltaPct": 0
   },
   "MDL": {
    "id": 454,
@@ -178,9 +178,9 @@
    "scale": 10,
    "rate": 1.6352,
    "perUnit": 0.16352,
-   "prev": 1.6275,
-   "delta": 0.0077,
-   "deltaPct": 0.473
+   "prev": 1.6352,
+   "delta": 0,
+   "deltaPct": 0
   },
   "NZD": {
    "id": 448,
@@ -188,9 +188,9 @@
    "scale": 1,
    "rate": 1.618,
    "perUnit": 1.618,
-   "prev": 1.624,
-   "delta": -0.006,
-   "deltaPct": -0.369
+   "prev": 1.618,
+   "delta": 0,
+   "deltaPct": 0
   },
   "NOK": {
    "id": 455,
@@ -198,9 +198,9 @@
    "scale": 10,
    "rate": 3.0217,
    "perUnit": 0.30217,
-   "prev": 3.0036,
-   "delta": 0.0181,
-   "deltaPct": 0.603
+   "prev": 3.0217,
+   "delta": 0,
+   "deltaPct": 0
   },
   "RUB": {
    "id": 456,
@@ -208,9 +208,9 @@
    "scale": 100,
    "rate": 3.6622,
    "perUnit": 0.036622,
-   "prev": 3.6635,
-   "delta": -0.0013,
-   "deltaPct": -0.035
+   "prev": 3.6622,
+   "delta": 0,
+   "deltaPct": 0
   },
   "XDR": {
    "id": 457,
@@ -218,9 +218,9 @@
    "scale": 1,
    "rate": 4.04,
    "perUnit": 4.04,
-   "prev": 4.0447,
-   "delta": -0.0047,
-   "deltaPct": -0.116
+   "prev": 4.04,
+   "delta": 0,
+   "deltaPct": 0
   },
   "SGD": {
    "id": 421,
@@ -228,9 +228,9 @@
    "scale": 1,
    "rate": 2.335,
    "perUnit": 2.335,
-   "prev": 2.3342,
-   "delta": 0.0008,
-   "deltaPct": 0.034
+   "prev": 2.335,
+   "delta": 0,
+   "deltaPct": 0
   },
   "KGS": {
    "id": 458,
@@ -238,9 +238,9 @@
    "scale": 100,
    "rate": 3.4787,
    "perUnit": 0.034787,
-   "prev": 3.4774,
-   "delta": 0.0013,
-   "deltaPct": 0.037
+   "prev": 3.4787,
+   "delta": 0,
+   "deltaPct": 0
   },
   "KZT": {
    "id": 459,
@@ -248,9 +248,9 @@
    "scale": 1000,
    "rate": 6.5661,
    "perUnit": 0.006566099999999999,
-   "prev": 6.5138,
-   "delta": 0.0523,
-   "deltaPct": 0.803
+   "prev": 6.5661,
+   "delta": 0,
+   "deltaPct": 0
   },
   "TRY": {
    "id": 460,
@@ -258,9 +258,9 @@
    "scale": 10,
    "rate": 0.5929,
    "perUnit": 0.059289999999999995,
-   "prev": 0.593,
-   "delta": -0.0001,
-   "deltaPct": -0.017
+   "prev": 0.5929,
+   "delta": 0,
+   "deltaPct": 0
   },
   "GBP": {
    "id": 429,
@@ -268,9 +268,9 @@
    "scale": 1,
    "rate": 3.8884,
    "perUnit": 3.8884,
-   "prev": 3.887,
-   "delta": 0.0014,
-   "deltaPct": 0.036
+   "prev": 3.8884,
+   "delta": 0,
+   "deltaPct": 0
   },
   "CZK": {
    "id": 463,
@@ -278,9 +278,9 @@
    "scale": 100,
    "rate": 13.2911,
    "perUnit": 0.132911,
-   "prev": 13.2943,
-   "delta": -0.0032,
-   "deltaPct": -0.024
+   "prev": 13.2911,
+   "delta": 0,
+   "deltaPct": 0
   },
   "SEK": {
    "id": 464,
@@ -288,9 +288,9 @@
    "scale": 10,
    "rate": 2.8729,
    "perUnit": 0.28729,
-   "prev": 2.8633,
-   "delta": 0.0096,
-   "deltaPct": 0.335
+   "prev": 2.8729,
+   "delta": 0,
+   "deltaPct": 0
   },
   "CHF": {
    "id": 426,
@@ -298,9 +298,9 @@
    "scale": 1,
    "rate": 3.5011,
    "perUnit": 3.5011,
-   "prev": 3.4924,
-   "delta": 0.0087,
-   "deltaPct": 0.249
+   "prev": 3.5011,
+   "delta": 0,
+   "deltaPct": 0
   }
  }
 }
