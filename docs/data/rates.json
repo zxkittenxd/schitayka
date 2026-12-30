@@ -1,306 +1,306 @@
 {
- "date": "2026-12-30T00:00:00",
- "generated": "2026-12-30T11:55:33.778Z",
+ "date": "2026-12-31T00:00:00",
+ "generated": "2026-12-30T22:28:11.260Z",
  "rates": {
   "AUD": {
    "id": 440,
    "name": "Австралийский доллар",
    "scale": 1,
-   "rate": 1.9671,
-   "perUnit": 1.9671,
-   "prev": 1.9522,
-   "delta": 0.0149,
-   "deltaPct": 0.763
+   "rate": 1.9625,
+   "perUnit": 1.9625,
+   "prev": 1.9671,
+   "delta": -0.0046,
+   "deltaPct": -0.234
   },
   "AMD": {
    "id": 510,
    "name": "Армянских драмов",
    "scale": 1000,
-   "rate": 8.4675,
-   "perUnit": 0.0084675,
-   "prev": 8.4171,
-   "delta": 0.0504,
-   "deltaPct": 0.599
+   "rate": 8.4642,
+   "perUnit": 0.0084642,
+   "prev": 8.4675,
+   "delta": -0.0033,
+   "deltaPct": -0.039
   },
   "BRL": {
    "id": 514,
    "name": "Бразильских реалов",
    "scale": 10,
-   "rate": 5.3079,
-   "perUnit": 0.53079,
-   "prev": 5.3215,
-   "delta": -0.0136,
-   "deltaPct": -0.256
+   "rate": 5.3286,
+   "perUnit": 0.53286,
+   "prev": 5.3079,
+   "delta": 0.0207,
+   "deltaPct": 0.39
   },
   "UAH": {
    "id": 449,
    "name": "Гривен",
    "scale": 100,
-   "rate": 6.6972,
-   "perUnit": 0.06697199999999999,
-   "prev": 6.6857,
-   "delta": 0.0115,
-   "deltaPct": 0.172
+   "rate": 6.6766,
+   "perUnit": 0.06676599999999999,
+   "prev": 6.6972,
+   "delta": -0.0206,
+   "deltaPct": -0.308
   },
   "DKK": {
    "id": 450,
    "name": "Датских крон",
    "scale": 10,
-   "rate": 4.3021,
-   "perUnit": 0.43021000000000004,
-   "prev": 4.2971,
-   "delta": 0.005,
-   "deltaPct": 0.116
+   "rate": 4.2969,
+   "perUnit": 0.42969,
+   "prev": 4.3021,
+   "delta": -0.0052,
+   "deltaPct": -0.121
   },
   "AED": {
    "id": 513,
    "name": "Дирхамов ОАЭ",
    "scale": 10,
-   "rate": 8.2102,
-   "perUnit": 0.8210200000000001,
-   "prev": 8.1865,
-   "delta": 0.0237,
-   "deltaPct": 0.29
+   "rate": 8.244,
+   "perUnit": 0.8244,
+   "prev": 8.2102,
+   "delta": 0.0338,
+   "deltaPct": 0.412
   },
   "USD": {
    "id": 431,
    "name": "Доллар США",
    "scale": 1,
-   "rate": 3.0152,
-   "perUnit": 3.0152,
-   "prev": 3.0065,
-   "delta": 0.0087,
-   "deltaPct": 0.289
+   "rate": 3.0276,
+   "perUnit": 3.0276,
+   "prev": 3.0152,
+   "delta": 0.0124,
+   "deltaPct": 0.411
   },
   "VND": {
    "id": 512,
    "name": "Донгов",
    "scale": 100000,
-   "rate": 11.6148,
-   "perUnit": 0.00011614800000000001,
-   "prev": 11.5728,
-   "delta": 0.042,
-   "deltaPct": 0.363
+   "rate": 11.6693,
+   "perUnit": 0.000116693,
+   "prev": 11.6148,
+   "delta": 0.0545,
+   "deltaPct": 0.469
   },
   "EUR": {
    "id": 451,
    "name": "Евро",
    "scale": 1,
-   "rate": 3.2162,
-   "perUnit": 3.2162,
-   "prev": 3.2117,
-   "delta": 0.0045,
-   "deltaPct": 0.14
+   "rate": 3.2123,
+   "perUnit": 3.2123,
+   "prev": 3.2162,
+   "delta": -0.0039,
+   "deltaPct": -0.121
   },
   "PLN": {
    "id": 452,
    "name": "Злотых",
    "scale": 10,
-   "rate": 7.2558,
-   "perUnit": 0.72558,
+   "rate": 7.2396,
+   "perUnit": 0.72396,
    "prev": 7.2558,
-   "delta": 0,
-   "deltaPct": 0
+   "delta": -0.0162,
+   "deltaPct": -0.223
   },
   "JPY": {
    "id": 508,
    "name": "Иен",
    "scale": 100,
-   "rate": 1.8525,
-   "perUnit": 0.018525,
-   "prev": 1.8458,
-   "delta": 0.0067,
-   "deltaPct": 0.363
+   "rate": 1.8634,
+   "perUnit": 0.018633999999999998,
+   "prev": 1.8525,
+   "delta": 0.0109,
+   "deltaPct": 0.588
   },
   "INR": {
    "id": 511,
    "name": "Индийских рупий",
    "scale": 100,
-   "rate": 3.2241,
-   "perUnit": 0.032241,
-   "prev": 3.2145,
-   "delta": 0.0096,
-   "deltaPct": 0.299
+   "rate": 3.2309,
+   "perUnit": 0.032309000000000004,
+   "prev": 3.2241,
+   "delta": 0.0068,
+   "deltaPct": 0.211
   },
   "IRR": {
    "id": 461,
    "name": "Иранских риалов",
    "scale": 100000,
-   "rate": 0.1484,
-   "perUnit": 0.0000014840000000000001,
-   "prev": 0.1479,
-   "delta": 0.0005,
-   "deltaPct": 0.338
+   "rate": 0.149,
+   "perUnit": 0.00000149,
+   "prev": 0.1484,
+   "delta": 0.0006,
+   "deltaPct": 0.404
   },
   "ISK": {
    "id": 453,
    "name": "Исландских крон",
    "scale": 100,
-   "rate": 2.3721,
-   "perUnit": 0.023721000000000003,
-   "prev": 2.3674,
-   "delta": 0.0047,
-   "deltaPct": 0.199
+   "rate": 2.3751,
+   "perUnit": 0.023751,
+   "prev": 2.3721,
+   "delta": 0.003,
+   "deltaPct": 0.126
   },
   "CAD": {
    "id": 371,
    "name": "Канадский доллар",
    "scale": 1,
-   "rate": 2.0996,
-   "perUnit": 2.0996,
-   "prev": 2.0934,
-   "delta": 0.0062,
-   "deltaPct": 0.296
+   "rate": 2.0975,
+   "perUnit": 2.0975,
+   "prev": 2.0996,
+   "delta": -0.0021,
+   "deltaPct": -0.1
   },
   "CNY": {
    "id": 462,
    "name": "Китайских юаней",
    "scale": 10,
-   "rate": 4.5091,
-   "perUnit": 0.45091000000000003,
-   "prev": 4.5002,
-   "delta": 0.0089,
-   "deltaPct": 0.198
+   "rate": 4.5279,
+   "perUnit": 0.45278999999999997,
+   "prev": 4.5091,
+   "delta": 0.0188,
+   "deltaPct": 0.417
   },
   "KWD": {
    "id": 394,
    "name": "Кувейтский динар",
    "scale": 1,
-   "rate": 9.6486,
-   "perUnit": 9.6486,
-   "prev": 9.6024,
-   "delta": 0.0462,
-   "deltaPct": 0.481
+   "rate": 9.7038,
+   "perUnit": 9.7038,
+   "prev": 9.6486,
+   "delta": 0.0552,
+   "deltaPct": 0.572
   },
   "MDL": {
    "id": 454,
    "name": "Молдавских леев",
    "scale": 10,
-   "rate": 1.6065,
-   "perUnit": 0.16065000000000002,
-   "prev": 1.6026,
-   "delta": 0.0039,
-   "deltaPct": 0.243
+   "rate": 1.6139,
+   "perUnit": 0.16138999999999998,
+   "prev": 1.6065,
+   "delta": 0.0074,
+   "deltaPct": 0.461
   },
   "NZD": {
    "id": 448,
    "name": "Новозеландский доллар",
    "scale": 1,
-   "rate": 1.622,
-   "perUnit": 1.622,
-   "prev": 1.6154,
-   "delta": 0.0066,
-   "deltaPct": 0.409
+   "rate": 1.6219,
+   "perUnit": 1.6219,
+   "prev": 1.622,
+   "delta": -0.0001,
+   "deltaPct": -0.006
   },
   "NOK": {
    "id": 455,
    "name": "Норвежских крон",
    "scale": 10,
-   "rate": 3.0408,
-   "perUnit": 0.30408,
-   "prev": 3.0197,
-   "delta": 0.0211,
-   "deltaPct": 0.699
+   "rate": 3.0266,
+   "perUnit": 0.30266000000000004,
+   "prev": 3.0408,
+   "delta": -0.0142,
+   "deltaPct": -0.467
   },
   "RUB": {
    "id": 456,
    "name": "Российских рублей",
    "scale": 100,
-   "rate": 3.6667,
-   "perUnit": 0.036667,
-   "prev": 3.6673,
-   "delta": -0.0006,
-   "deltaPct": -0.016
+   "rate": 3.654,
+   "perUnit": 0.036539999999999996,
+   "prev": 3.6667,
+   "delta": -0.0127,
+   "deltaPct": -0.346
   },
   "XDR": {
    "id": 457,
    "name": "СДР (Специальные права заимствования)",
    "scale": 1,
-   "rate": 4.0033,
-   "perUnit": 4.0033,
-   "prev": 3.9947,
-   "delta": 0.0086,
-   "deltaPct": 0.215
+   "rate": 4.0209,
+   "perUnit": 4.0209,
+   "prev": 4.0033,
+   "delta": 0.0176,
+   "deltaPct": 0.44
   },
   "SGD": {
    "id": 421,
    "name": "Сингапурcкий доллар",
    "scale": 1,
-   "rate": 2.3198,
-   "perUnit": 2.3198,
-   "prev": 2.3102,
-   "delta": 0.0096,
-   "deltaPct": 0.416
+   "rate": 2.3258,
+   "perUnit": 2.3258,
+   "prev": 2.3198,
+   "delta": 0.006,
+   "deltaPct": 0.259
   },
   "KGS": {
    "id": 458,
    "name": "Сомов",
    "scale": 100,
-   "rate": 3.4479,
-   "perUnit": 0.034479,
-   "prev": 3.438,
-   "delta": 0.0099,
-   "deltaPct": 0.288
+   "rate": 3.4621,
+   "perUnit": 0.034621,
+   "prev": 3.4479,
+   "delta": 0.0142,
+   "deltaPct": 0.412
   },
   "KZT": {
    "id": 459,
    "name": "Тенге",
    "scale": 1000,
-   "rate": 6.6606,
-   "perUnit": 0.0066606,
-   "prev": 6.5856,
-   "delta": 0.075,
-   "deltaPct": 1.139
+   "rate": 6.6843,
+   "perUnit": 0.006684300000000001,
+   "prev": 6.6606,
+   "delta": 0.0237,
+   "deltaPct": 0.356
   },
   "TRY": {
    "id": 460,
    "name": "Турецких лир",
    "scale": 10,
-   "rate": 0.5835,
-   "perUnit": 0.05835,
-   "prev": 0.5821,
-   "delta": 0.0014,
-   "deltaPct": 0.241
+   "rate": 0.5856,
+   "perUnit": 0.05856,
+   "prev": 0.5835,
+   "delta": 0.0021,
+   "deltaPct": 0.36
   },
   "GBP": {
    "id": 429,
    "name": "Фунт стерлингов",
    "scale": 1,
-   "rate": 3.8548,
-   "perUnit": 3.8548,
-   "prev": 3.8375,
-   "delta": 0.0173,
-   "deltaPct": 0.451
+   "rate": 3.8477,
+   "perUnit": 3.8477,
+   "prev": 3.8548,
+   "delta": -0.0071,
+   "deltaPct": -0.184
   },
   "CZK": {
    "id": 463,
    "name": "Чешских крон",
    "scale": 100,
-   "rate": 13.1122,
-   "perUnit": 0.131122,
-   "prev": 13.1203,
-   "delta": -0.0081,
-   "deltaPct": -0.062
+   "rate": 13.117,
+   "perUnit": 0.13117,
+   "prev": 13.1122,
+   "delta": 0.0048,
+   "deltaPct": 0.037
   },
   "SEK": {
    "id": 464,
    "name": "Шведских крон",
    "scale": 10,
-   "rate": 2.8689,
-   "perUnit": 0.28689,
-   "prev": 2.8582,
-   "delta": 0.0107,
-   "deltaPct": 0.374
+   "rate": 2.8627,
+   "perUnit": 0.28626999999999997,
+   "prev": 2.8689,
+   "delta": -0.0062,
+   "deltaPct": -0.216
   },
   "CHF": {
    "id": 426,
    "name": "Швейцарский франк",
    "scale": 1,
-   "rate": 3.485,
-   "perUnit": 3.485,
-   "prev": 3.4765,
-   "delta": 0.0085,
-   "deltaPct": 0.244
+   "rate": 3.4894,
+   "perUnit": 3.4894,
+   "prev": 3.485,
+   "delta": 0.0044,
+   "deltaPct": 0.126
   }
  }
 }
